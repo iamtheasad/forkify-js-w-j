@@ -13,8 +13,9 @@ This project showcases strong fundamentals in **state management, API integratio
 
 ## 🚀 Live Demo
 
-🔗 **Live URL:** https://forkify-js-w-j.netlify.app/  
-🔗 **Repository:** https://github.com/iamtheasad/forkify-js-w-j
+🔗 **Live URL:** <a href="https://forkify-js-w-j.netlify.app/" target="_blank">https://forkify-js-w-j.netlify.app/</a>
+
+🔗 **Repository:** <a href="https://github.com/iamtheasad/forkify-js-w-j">Repository</a>
 
 ---
 

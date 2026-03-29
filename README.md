@@ -94,7 +94,7 @@ src/
 
 ## 📸 Screenshots
 
-> _Add UI screenshots here to improve recruiter impression_
+> ![alt text](image.png)
 
 ---
 

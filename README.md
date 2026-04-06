@@ -143,9 +143,9 @@ This project is for **learning purposes only** and not intended for commercial u
 ## 👨‍💻 Author
 
 **Md Rana**  
-Frontend Engineer (React / Next.js)
+Frontend Engineer (JavaScript / React / Next.js)
 
-- 🔗 LinkedIn: [https://www.linkedin.com/in/iamtheasad/](#)
+- 🔗 LinkedIn: https://www.linkedin.com/in/iamtheasad/
 - 🐙 GitHub: https://github.com/iamtheasad
 
 ---
